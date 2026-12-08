@@ -20,7 +20,10 @@ p=\operatorname{Tr}(\rho\,\Omega)=\omega_0+\lvert\vec\omega\rvert\,(\hat n\cdot\
 $$
 $\hat n\cdot\vec r$ is the signed distance of $\vec r$ from the plane through the origin.
 
-<video src="media/q-distance.mp4" poster="media/q-distance.png" width="800" controls autoplay loop muted playsinline preload="none"></video>
+<figure class="figure">
+
+
+<video src="media/q-distance.mp4" poster="media/q-distance.png" width="520" controls autoplay loop muted playsinline preload="none"></video>
 
 </figure>
 

@@ -17,6 +17,6 @@ A rounder ellipsoid gives a higher $S$, so one number tracks the shape.
 
 <figure class="figure">
 
-<video src="media/g-spread-sphere.mp4" poster="media/g-spread-sphere.png" width="800" controls autoplay loop muted playsinline preload="none"></video>
+<video src="media/g-spread-sphere.mp4" poster="media/g-spread-sphere.png" width="730" controls autoplay loop muted playsinline preload="none"></video>
 
 </figure>

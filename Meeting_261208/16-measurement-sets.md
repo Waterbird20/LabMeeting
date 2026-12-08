@@ -16,6 +16,6 @@ The estimates form a cloud around $\vec r$ with $\delta p=\sqrt{p(1-p)/n}$ per s
 
 <figure class="figure">
 
-<video src="media/q-sets.mp4" poster="media/q-sets.png" width="800" controls autoplay loop muted playsinline preload="none"></video>
+<video src="media/q-sets.mp4" poster="media/q-sets.png" width="690" controls autoplay loop muted playsinline preload="none"></video>
 
 </figure>

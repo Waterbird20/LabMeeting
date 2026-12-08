@@ -19,7 +19,7 @@ $$
 
 <figure class="figure">
 
-<video src="media/g-svd-sphere.mp4" poster="media/g-svd-sphere.png" width="800" controls autoplay loop muted playsinline preload="none"></video>
+<video src="media/g-svd-sphere.mp4" poster="media/g-svd-sphere.png" width="660" controls autoplay loop muted playsinline preload="none"></video>
 
 </figure>
 
